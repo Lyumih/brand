@@ -1,6 +1,6 @@
 {
   "name": "brand_app",
-  "version": "0.0.20261227142104",
+  "version": "0.0.20261228173749",
   "exports": {
     "node": {
       "import": "./node.mjs",
